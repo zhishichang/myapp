@@ -33,3 +33,6 @@ build/
 # Coverage
 coverage/
 .nyc_output/
+
+# Claude Code
+.claude/
